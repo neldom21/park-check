@@ -1,0 +1,19 @@
+{
+  "name": "park-check",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Alerts you when your Tesla parks in SF and street sweeping, a meter or a time limit is coming.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "@turf/turf": "^7.1.0",
+    "tsdav": "^2.5.2",
+    "web-push": "^3.6.7"
+  }
+}
